@@ -14,6 +14,15 @@ I build and evaluate language-model applications with Python and PyTorch. My wor
 | [Razorbill](https://github.com/xsanxxhez/Razorbill2) | Co-founded a geospatial AI demo that routes requests to data adapters. The prototype uses Python and Flask, Claude 3.5 Sonnet via OpenRouter, React and CesiumJS. |
 | [/ARGUMENT](https://github.com/xsanxxhez/ARGUMENT) | Built a workforce platform for rotational-shift hiring with three user roles and six relational models using NestJS, Next.js, PostgreSQL and Prisma. |
 
+## Technical stack
+
+| Area | Tools and applications |
+| --- | --- |
+| **LLMs and NLP** | Python, PyTorch, Hugging Face Transformers, Qwen2.5 and DistilBERT. PEFT, LoRA/QLoRA, TRL and bitsandbytes for fine-tuning, with macro-F1 and accuracy for text classification. |
+| **Databases and vector search** | PostgreSQL with Prisma for application data, Redis for caching and state, and Neo4j for graph-backed retrieval. Qdrant and ChromaDB for vector retrieval. |
+| **Image and video generation** | Stable Diffusion, Hugging Face Diffusers and ComfyUI for diffusion workflows. ControlNet, IP-Adapter and DWPose for conditioning, and AnimateDiff for video experiments. |
+| **Agents and inference** | LangChain and LangGraph for RAG and agent workflows. vLLM and OpenRouter for model access, FastAPI for APIs and Docker for local services. |
+
 ## Independent engineering studies
 
 - **Anlatan / NovelAI** · Designed reference workflows for narrative LLM adaptation with Pythia and LoRA, and resolution-aware image generation with SDXL.
