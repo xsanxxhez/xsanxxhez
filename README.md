@@ -10,9 +10,9 @@ I build and evaluate language-model applications with Python and PyTorch. My wor
 
 | Project | Engineering work |
 | --- | --- |
-| [/AIST](https://github.com/xsanxxhez/AIST) | Authenticated document-aware AI assistant with DeepSeek via OpenRouter. Documented a Belarus-focused Qwen2.5-7B adaptation with 4-bit QLoRA, source-grouped evaluation, and separate vLLM serving. |
-| [Razorbill](https://github.com/xsanxxhez/Razorbill2) | Co-founded a geospatial AI demo that routes requests to data adapters. The prototype uses Python and Flask, Claude 3.5 Sonnet via OpenRouter, React and CesiumJS. |
-| [/ARGUMENT](https://github.com/xsanxxhez/ARGUMENT) | Built a workforce platform for rotational-shift hiring with three user roles and six relational models using NestJS, Next.js, PostgreSQL and Prisma. |
+| [/AIST](https://github.com/xsanxxhez/AIST) | Document-aware assistant with Google sign-in, PostgreSQL chat history, and PDF/DOCX/text context. Runs with DeepSeek via OpenRouter or a separate OpenAI-compatible endpoint such as vLLM. [Setup and integration tests](https://github.com/xsanxxhez/AIST#verification). |
+| [Razorbill](https://github.com/xsanxxhez/Razorbill2) | Co-founded a geospatial AI demo with four data adapters, GeoJSON layers, and a 30-minute cache. Built with Flask, React and CesiumJS. The routing agent supports OpenRouter and a rule-based mode without credentials. |
+| [/ARGUMENT](https://github.com/xsanxxhez/ARGUMENT) | Built a workforce platform for rotational-shift hiring with three user roles and six relational models using NestJS, Next.js, PostgreSQL and Prisma. [Local API and web setup](https://github.com/xsanxxhez/ARGUMENT#local-development). |
 
 ## Technical stack
 
